@@ -1,0 +1,4 @@
+OPENAI_API_KEY = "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"
+
+OPENAI_MODEL = "gpt-4o-mini"
+OPENAI_EMBEDDINGS = "text-embedding-3-small"
